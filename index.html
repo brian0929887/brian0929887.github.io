@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>작가 브라이언 · 박규식</title>
+  <meta name="description" content="제주에서 쓰고 일하는 호텔리어, 작가 브라이언(박규식)의 공식 홈페이지입니다. 《나는 호텔리어입니다》, 《강의팔이의 노예들》 두 권의 책과 공식 채널을 소개합니다." />
+  <meta name="author" content="박규식 (브라이언)" />
+  <link rel="canonical" href="https://brian0929887.github.io/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%96%3C/text%3E%3C/svg%3E" />
+
+  <!-- Link previews -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="작가 브라이언 · 박규식" />
+  <meta property="og:title" content="작가 브라이언 · 박규식 | 제주에서 쓰는 호텔리어" />
+  <meta property="og:description" content="《나는 호텔리어입니다》 《강의팔이의 노예들》을 쓴 작가 브라이언(박규식)의 공식 홈페이지. 제주에서 사람과 일상을 수집합니다." />
+  <meta property="og:url" content="https://brian0929887.github.io/" />
+  <meta property="og:image" content="https://brian0929887.github.io/cover-hotel.jpg" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="작가 브라이언 · 박규식" />
+  <meta name="twitter:description" content="《나는 호텔리어입니다》 《강의팔이의 노예들》을 쓴 작가 브라이언(박규식)의 공식 홈페이지." />
+  <meta name="twitter:image" content="https://brian0929887.github.io/cover-hotel.jpg" />
+
+  <!-- Web fonts -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" />
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --surface: #FFFFFF;
+      --surface-soft: #F3EDE3;
+      --ink: #1C1B18;
+      --ink-muted: #5C574E;
+      --ink-subtle: #8B8376;
+      --accent: #1E4D3B;
+      --accent-soft: #E6EFEA;
+      --gold: #A67C37;
+      --border: #E6DFD3;
+      --shadow: 0 10px 30px rgba(28, 27, 24, 0.06);
+      --radius: 18px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #131517;
+        --surface: #1B1E22;
+        --surface-soft: #23272C;
+        --ink: #F2EFE9;
+        --ink-muted: #B6B0A6;
+        --ink-subtle: #827C73;
+        --accent: #5BB38E;
+        --accent-soft: rgba(91, 179, 142, 0.14);
+        --gold: #D4AC63;
+        --border: #2C3138;
+        --shadow: 0 12px 34px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    .serif {
+      font-family: 'Hahmlet', Georgia, serif;
+    }
+
+    .mono {
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 20px 18px calc(44px + env(safe-area-inset-bottom));
+    }
+
+    /* Top bar */
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 6px 0 22px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    .brand-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .loc-badge {
+      font-size: 12px;
+      color: var(--gold);
+      background: rgba(166, 124, 55, 0.12);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    /* Hero */
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 28px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "“";
+      font-family: 'Hahmlet', serif;
+      position: absolute;
+      right: 22px;
+      top: -10px;
+      font-size: 130px;
+      line-height: 1;
+      color: var(--accent);
+      opacity: 0.08;
+      pointer-events: none;
+    }
+
+    .hero-kicker {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: 30px;
+      line-height: 1.28;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-sub {
+      margin: 0 0 18px;
+      font-size: 15px;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    .hero-quote {
+      margin: 0 0 22px;
+      padding: 14px 16px;
+      border-left: 3px solid var(--gold);
+      background: var(--surface-soft);
+      border-radius: 0 12px 12px 0;
+      font-size: 15px;
+      color: var(--ink);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--ink);
+      transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    /* Section Header */
+    .sec-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin: 34px 0 14px;
+    }
+
+    .sec-head h2 {
+      margin: 0;
+      font-size: 21px;
+      font-weight: 700;
+    }
+
+    .sec-head span {
+      font-size: 12px;
+      color: var(--ink-subtle);
+    }
+
+    /* Books Grid */
+    .books-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 700px) {
+      .books-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .hero {
+        padding: 40px 36px;
+      }
+      .hero h1 {
+        font-size: 36px;
+      }
+    }
+
+    .book-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .book-top {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .book-cover {
+      width: 96px;
+      flex-shrink: 0;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+      background: var(--surface-soft);
+    }
+
+    .book-cover img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+    }
+
+    .book-meta {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .book-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--gold);
+      background: rgba(166, 124, 55, 0.12);
+      padding: 3px 8px;
+      border-radius: 6px;
+      margin-bottom: 6px;
+    }
+
+    .book-title {
+      margin: 0 0 6px;
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+
+    .book-specs {
+      font-size: 12px;
+      color: var(--ink-subtle);
+      line-height: 1.5;
+    }
+
+    .book-desc {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    .book-foot {
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .book-price {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    /* Two-column lower area on wide */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      margin-top: 28px;
+    }
+
+    @media (min-width: 740px) {
+      .two-col {
+        grid-template-columns: 1.15fr 0.85fr;
+      }
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .panel h3 {
+      margin: 0 0 14px;
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    /* Timeline */
+    .timeline {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .timeline li {
+      display: grid;
+      grid-template-columns: 82px 1fr;
+      gap: 12px;
+      font-size: 14px;
+      align-items: start;
+    }
+
+    .t-date {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      padding-top: 2px;
+    }
+
+    .t-text strong {
+      display: block;
+      margin-bottom: 2px;
+      color: var(--ink);
+    }
+
+    .t-text span {
+      color: var(--ink-muted);
+      font-size: 13px;
+    }
+
+    /* Links hub */
+    .link-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .link-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 14px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      text-decoration: none;
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .link-item small {
+      display: block;
+      font-size: 12px;
+      font-weight: 400;
+      color: var(--ink-subtle);
+    }
+
+    .link-arrow {
+      color: var(--accent);
+      font-size: 16px;
+    }
+
+    /* Guestbook */
+    .guestbook-form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .input {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 14px;
+    }
+
+    .guest-row {
+      display: flex;
+      gap: 8px;
+    }
+
+    .guest-row .input-name {
+      width: 34%;
+    }
+
+    .note-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .note-item {
+      padding: 11px 13px;
+      border-radius: 12px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      font-size: 13.5px;
+    }
+
+    .note-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11.5px;
+      color: var(--ink-subtle);
+      margin-bottom: 3px;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span>AUTHOR BRIAN · PARK GYUSIK</span>
+      </div>
+      <div class="loc-badge">JEJU, KOREA</div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-kicker">출간작가 · 제주 호텔리어</div>
+      <h1 class="serif">브라이언 <span style="font-weight: 400; color: var(--ink-muted);">| 박규식</span></h1>
+      <p class="hero-sub">제주에서 사람과 일상을 수집하는 호텔리어 · 두 권의 책을 쓴 작가</p>
+      <blockquote class="hero-quote serif">
+        “기억은 결국, 문장으로 남으니까.<br />
+        세상에 버릴 경험은 하나도 없었다.”
+      </blockquote>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://brunch.co.kr/@jeju-brian">브런치 글 읽기</a>
+        <a class="btn" href="https://naver.me/x8km7nlX">네이버 인물정보</a>
+      </div>
+    </section>
+
+    <div class="sec-head">
+      <h2 class="serif">출간 도서</h2>
+      <span>교보문고 퍼블(POD) · 단행본 2권</span>
+    </div>
+
+    <section class="books-grid">
+      <article class="book-card">
+        <div class="book-top">
+          <div class="book-cover">
+            <img src="cover-hotel.jpg" alt="나는 호텔리어입니다 표지" />
+          </div>
+          <div class="book-meta">
+            <span class="book-tag">에세이 · 생존기</span>
+            <h3 class="book-title serif">나는 호텔리어입니다</h3>
+            <div class="book-specs mono">
+              2026.12.02 출간 · 156쪽<br />
+              ISBN 9788924288254
+            </div>
+          </div>
+        </div>
+        <p class="book-desc">
+          경차 한 대에 인생을 싣고 낯선 섬 제주에서 다시 시작한 가장의 기록. 화려한 호텔 로비 뒤, 바닥부터 다시 배워 살아남은 현장의 진짜 이야기입니다.
+        </p>
+        <div class="book-foot">
+          <span class="book-price">정가 10,000원</span>
+          <a class="btn btn-primary" href="https://product.kyobobook.co.kr/detail/S000222125673">교보문고 보기</a>
+        </div>
+      </article>
+
+      <article class="book-card">
+        <div class="book-top">
+          <div class="book-cover">
+            <img src="cover-lecture.jpg" alt="강의팔이의 노예들 표지" />
+          </div>
+          <div class="book-meta">
+            <span class="book-tag">소설 · 브런치북</span>
+            <h3 class="book-title serif">강의팔이의 노예들</h3>
+            <div class="book-specs mono">
+              2026.11.01 출간 · 151쪽<br />
+              ISBN 9788924276985
+            </div>
+          </div>
+        </div>
+        <p class="book-desc">
+          “하루 1시간만 일하면 월 1,000만 원.” 절박한 마음을 파고드는 유혹 앞에서 멈칫했던 순간을 담아, 가짜 성공이 아닌 진짜 현생을 응원하는 소설입니다.
+        </p>
+        <div class="book-foot">
+          <span class="book-price">정가 15,000원</span>
+          <a class="btn btn-primary" href="https://product.kyobobook.co.kr/detail/S000221938115">교보문고 보기</a>
+        </div>
+      </article>
+    </section>
+
+    <div class="two-col">
+      <section class="panel">
+        <h3 class="serif">작가 소개와 걸어온 길</h3>
+        <ul class="timeline">
+          <li>
+            <span class="t-date mono">브런치</span>
+            <div class="t-text">
+              <strong>30번의 낙방, 31번째 합격</strong>
+              <span>조회수 3이던 글쓰기를 멈추지 않고 브런치북 연재까지 이어 왔습니다.</span>
+            </div>
+          </li>
+          <li>
+            <span class="t-date mono">2026.11</span>
+            <div class="t-text">
+              <strong>첫 번째 책 《강의팔이의 노예들》 출간</strong>
+              <span>브런치 연재 소설을 교보문고 퍼블(POD) 단행본으로 펴냈습니다.</span>
+            </div>
+          </li>
+          <li>
+            <span class="t-date mono">2026.12</span>
+            <div class="t-text">
+              <strong>두 번째 책 《나는 호텔리어입니다》 출간</strong>
+              <span>국립중앙도서관 문학 분야 등록, 네이버 인물정보 본명·필명 등재.</span>
+            </div>
+          </li>
+          <li>
+            <span class="t-date mono">현재</span>
+            <div class="t-text">
+              <strong>제주에서 쓰고 일하는 중</strong>
+              <span>세종사이버대 호텔관광경영학 전공과 함께 제주 일상을 기록합니다.</span>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="panel">
+        <h3 class="serif">공식 채널</h3>
+        <div class="link-list">
+          <a class="link-item" href="https://brunch.co.kr/@jeju-brian">
+            <div>
+              브런치 (Brunch)
+              <small>@jeju-brian · 에세이 &amp; 연재</small>
+            </div>
+            <span class="link-arrow">→</span>
+          </a>
+          <a class="link-item" href="https://naver.me/x8km7nlX">
+            <div>
+              네이버 인물정보
+              <small>브라이언 (박규식) 공식 프로필</small>
+            </div>
+            <span class="link-arrow">→</span>
+          </a>
+          <a class="link-item" href="https://author-brian.blogspot.com/">
+            <div>
+              작가 블로그 (Blogger)
+              <small>도서 아카이브 · 작가 소식</small>
+            </div>
+            <span class="link-arrow">→</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <section class="panel" style="margin-top: 20px;">
+      <h3 class="serif">독자 한마디 · 방명록</h3>
+      <p style="margin: 0 0 14px; font-size: 12.5px; color: var(--ink-subtle);">
+        남긴 글은 방문하신 분의 브라우저에만 저장되어 그 기기에서만 보입니다. 오래 남길 감상은
+        <a href="https://brunch.co.kr/@jeju-brian" style="color: var(--accent);">브런치</a>나
+        <a href="https://author-brian.blogspot.com/" style="color: var(--accent);">블로그</a>에 남겨 주세요.
+      </p>
+      <form class="guestbook-form" id="guestForm">
+        <div class="guest-row">
+          <input class="input input-name" id="guestName" type="text" placeholder="이름 또는 닉네임" maxlength="20" />
+          <input class="input" id="guestMsg" type="text" placeholder="응원이나 책 감상을 남겨 주세요" maxlength="120" />
+        </div>
+        <button class="btn btn-primary" type="submit" style="align-self: flex-end;">한마디 남기기</button>
+      </form>
+      <div class="note-list" id="noteList"></div>
+    </section>
+
+  </div>
+
+  <script>
+    (function () {
+      const KEY_PREFIX = "author_brian_note_";
+      const listEl = document.getElementById("noteList");
+      const formEl = document.getElementById("guestForm");
+      const nameEl = document.getElementById("guestName");
+      const msgEl = document.getElementById("guestMsg");
+
+      const defaultNotes = [
+        {
+          name: "브라이언 작가",
+          msg: "방문해 주셔서 감사합니다. 오늘도 제주에서 사람과 일상을 수집합니다.",
+          date: "2026.12.13"
+        }
+      ];
+
+      function loadNotes() {
+        const items = [];
+        try {
+          for (let i = 0; i < localStorage.length; i++) {
+            const k = localStorage.key(i);
+            if (k && k.indexOf(KEY_PREFIX) === 0) {
+              const raw = localStorage.getItem(k);
+              if (raw) {
+                items.push({ key: k, data: JSON.parse(raw) });
+              }
+            }
+          }
+        } catch (e) {}
+        items.sort((a, b) => (b.key > a.key ? 1 : -1));
+        return items.map((x) => x.data);
+      }
+
+      function render() {
+        const saved = loadNotes();
+        const all = saved.concat(defaultNotes);
+        listEl.textContent = "";
+        all.forEach((item) => {
+          const card = document.createElement("div");
+          card.className = "note-item";
+
+          const meta = document.createElement("div");
+          meta.className = "note-meta";
+
+          const who = document.createElement("strong");
+          who.textContent = item.name || "독자";
+
+          const when = document.createElement("span");
+          when.textContent = item.date || "";
+
+          meta.appendChild(who);
+          meta.appendChild(when);
+
+          const body = document.createElement("div");
+          body.textContent = item.msg || "";
+
+          card.appendChild(meta);
+          card.appendChild(body);
+          listEl.appendChild(card);
+        });
+      }
+
+      formEl.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const name = nameEl.value.trim() || "익명 독자";
+        const msg = msgEl.value.trim();
+        if (!msg) return;
+
+        const now = new Date();
+        const y = now.getFullYear();
+        const m = String(now.getMonth() + 1).padStart(2, "0");
+        const d = String(now.getDate()).padStart(2, "0");
+        const entry = { name: name, msg: msg, date: y + "." + m + "." + d };
+        const key = KEY_PREFIX + Date.now();
+        try {
+          localStorage.setItem(key, JSON.stringify(entry));
+        } catch (e) {}
+        msgEl.value = "";
+        render();
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
