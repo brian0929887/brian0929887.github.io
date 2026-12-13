@@ -149,6 +149,52 @@
       color: var(--accent);
       opacity: 0.08;
       pointer-events: none;
+      z-index: 0;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .hero-text {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .hero-photo {
+      order: -1;
+      margin: 0;
+      width: 124px;
+      flex-shrink: 0;
+    }
+
+    .hero-photo img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center 18%;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      background: var(--surface-soft);
+    }
+
+    @media (min-width: 680px) {
+      .hero-inner {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 30px;
+      }
+      .hero-photo {
+        order: 0;
+        width: 214px;
+      }
     }
 
     .hero-kicker {
@@ -505,16 +551,23 @@
     </header>
 
     <section class="hero">
-      <div class="hero-kicker">출간작가 · 제주 호텔리어</div>
-      <h1 class="serif">브라이언 <span style="font-weight: 400; color: var(--ink-muted);">| 박규식</span></h1>
-      <p class="hero-sub">제주에서 사람과 일상을 수집하는 호텔리어 · 두 권의 책을 쓴 작가</p>
-      <blockquote class="hero-quote serif">
-        “기억은 결국, 문장으로 남으니까.<br />
-        세상에 버릴 경험은 하나도 없었다.”
-      </blockquote>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="https://brunch.co.kr/@jeju-brian">브런치 글 읽기</a>
-        <a class="btn" href="https://naver.me/x8km7nlX">네이버 인물정보</a>
+      <div class="hero-inner">
+        <figure class="hero-photo">
+          <img src="profile.jpg" width="760" height="950" alt="작가 브라이언(박규식) 프로필 사진" decoding="async" />
+        </figure>
+        <div class="hero-text">
+          <div class="hero-kicker">출간작가 · 제주 호텔리어</div>
+          <h1 class="serif">브라이언 <span style="font-weight: 400; color: var(--ink-muted);">| 박규식</span></h1>
+          <p class="hero-sub">제주에서 사람과 일상을 수집하는 호텔리어 · 두 권의 책을 쓴 작가</p>
+          <blockquote class="hero-quote serif">
+            “기억은 결국, 문장으로 남으니까.<br />
+            세상에 버릴 경험은 하나도 없었다.”
+          </blockquote>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://brunch.co.kr/@jeju-brian">브런치 글 읽기</a>
+            <a class="btn" href="https://naver.me/x8km7nlX">네이버 인물정보</a>
+          </div>
+        </div>
       </div>
     </section>
 
